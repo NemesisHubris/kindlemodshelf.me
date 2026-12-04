@@ -26,6 +26,11 @@
   - Menu options may be cut off on small screens
   - Best for slow-paced or puzzle games
 
+## Gambatte-K or Gambatte-K2?
+
+  - **Gambatte-K** (this page) is the original build. It stays stable on older and softfloat Kindles, but its screen refresh makes most games unplayable.
+  - **[Gambatte-K2](/gambatte-k2)** adds touch controls, multi-touch and a faster FBInk display mode, and supports both hardfloat and softfloat firmware.
+
 ## Credits
 
   - **liim**

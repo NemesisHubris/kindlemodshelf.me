@@ -28,3 +28,11 @@
 
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable
+
+# Downloads are files, not pages: let Google fetch them but never index them
+/downloads/*
+  X-Robots-Tag: noindex
+
+# Feed is for readers, not search results
+/rss.xml
+  X-Robots-Tag: noindex

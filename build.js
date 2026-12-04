@@ -65,6 +65,35 @@ function trimDesc(t, n = 158) {
   if (t.length <= n) return t;
   return t.slice(0, n).replace(/\s+\S*$/, '').replace(/[,;:\-\s]+$/, '') + '…';
 }
+// Structured data for each guide: the article itself plus a breadcrumb trail back to the homepage.
+function jsonLd(slug, title, desc, url) {
+  const data = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'TechArticle',
+        '@id': `${url}#article`,
+        headline: title,
+        description: desc,
+        url,
+        inLanguage: 'en',
+        mainEntityOfPage: url,
+        image: `${SITE_URL_BASE}/og-image.png`,
+        isPartOf: { '@type': 'WebSite', name: 'Kindle Mod Shelf', url: `${SITE_URL_BASE}/` },
+        publisher: { '@type': 'Organization', name: 'KindleModShelf', url: `${SITE_URL_BASE}/`, logo: { '@type': 'ImageObject', url: `${SITE_URL_BASE}/apple-touch-icon.png` } },
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL_BASE}/` },
+          { '@type': 'ListItem', position: 2, name: title, item: url },
+        ],
+      },
+    ],
+  };
+  // "<" is escaped so page text can never close the script tag early.
+  return JSON.stringify(data).replace(/</g, '\\u003c');
+}
 function buildShell(slug, md) {
   const h1 = md.match(/^#\s+(.+)$/m);
   const title = h1 ? plain(h1[1]) : 'KindleModShelf';
@@ -91,7 +120,9 @@ function buildShell(slug, md) {
     `  <meta property="og:image:width" content="1200">\n` +
     `  <meta property="og:image:height" content="630">\n` +
     `  <meta name="twitter:image" content="https://kindlemodshelf.me/og-image.png">\n` +
-    `  <meta name="twitter:card" content="summary_large_image">`;
+    `  <meta name="twitter:card" content="summary_large_image">` +
+    (NOINDEX_SLUGS.has(slug) ? '' : `\n  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">`) +
+    (h1 ? `\n  <script type="application/ld+json">${jsonLd(slug, title, desc, url)}</script>` : '');
   let out = template
     .replace(/\s*<meta name="robots" content="noindex, nofollow">/, NOINDEX_SLUGS.has(slug) ? '\n  <meta name="robots" content="noindex, nofollow">' : '')
     .replace('<title>KindleModShelf</title>', () => head)
