@@ -261,6 +261,7 @@ These are untested unless noted. Some need a server, an API key or a Home Assist
   - [**Simple UI v1.5 Wallpapers and Icon Packs (Reddit post)**](https://www.reddit.com/r/koreader/comments/1te05y5/update_simple_ui_v15_wallpapers_custom_icon_packs/) \- Wallpapers, icon packs and UI fonts for SimpleUI. Described in the Reddit post; not checked yet
   - [**K-Bridge**](https://github.com/Soshi31/K-Bridge) \- Desktop app: converts PDFs to EPUB and sends screensavers and wallpapers to KOReader over SSH (new project)
   - [**Life Dashboard**](https://github.com/davidhampgonsalves/Life-Dashboard) \- Low-power e-ink dashboard for everyday life, on a hacked Kindle (needs setup on the device)
+  - [**InkDock**](https://github.com/maheshsaiganesh/inkdock) \- Uses a Windows PC or Mac to render an always-on e-ink dashboard for a jailbroken Kindle. New project (days old), needs a computer running Python. Freezes the stock interface while it runs
 
 ## Icon Packs, Fonts and Theme Tools
 
