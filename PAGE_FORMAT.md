@@ -29,7 +29,7 @@ Each card shows one type tag: App, Tool, Plugin, Patch, Theme, Game, Emulator, M
 
   - **Download** may go straight to a file or to the project's releases page.
   - **Open** goes to the project's home page (its repository or website), never to a releases page or a file.
-  - **More** goes to a page on this site. Use it only when the page adds something the project's own page does not. Small projects with a repository link do not get a page of their own.
+  - **More** goes to a page on this site. Use it only when the page adds something the project's own page does not. A page someone wrote for their project is welcome. Never ask a contributor to remove their page.
 
 ## Workflow
 
