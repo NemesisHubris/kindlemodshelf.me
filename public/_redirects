@@ -6,3 +6,74 @@
 /llusion.html   /illusion    301
 /llusion        /illusion    301
 /redesign/shortcuts  /shortcuts  301
+
+# More old URLs that Google still lists as 404 (also the .html forms)
+# Removed games and zip-hosted apps now live on Other Cool Stuff
+/2048        /othercoolstuff  301
+/2048.html   /othercoolstuff  301
+/snake        /othercoolstuff  301
+/snake.html   /othercoolstuff  301
+/tetris        /othercoolstuff  301
+/tetris.html   /othercoolstuff  301
+/connect4        /othercoolstuff  301
+/connect4.html   /othercoolstuff  301
+/towerofhanoi        /othercoolstuff  301
+/towerofhanoi.html   /othercoolstuff  301
+/universalpaperclips        /othercoolstuff  301
+/universalpaperclips.html   /othercoolstuff  301
+/tictactoe        /othercoolstuff  301
+/tictactoe.html   /othercoolstuff  301
+/ninemensmorris        /othercoolstuff  301
+/ninemensmorris.html   /othercoolstuff  301
+/recommendations        /othercoolstuff  301
+/recommendations.html   /othercoolstuff  301
+# Retired projects are kept on the Archived page
+/kindleforge        /archived  301
+/kindleforge.html   /archived  301
+/peki        /archived  301
+/peki.html   /archived  301
+/hotfixupdater        /archived  301
+/hotfixupdater.html   /archived  301
+/nano        /archived  301
+/nano.html   /archived  301
+/kindle-bt-keepalive        /archived  301
+/kindle-bt-keepalive.html   /archived  301
+/debrick        /archived  301
+/debrick.html   /archived  301
+# Alpine guide merged into the chroots page
+/alpine        /all-kindle-linux-chroots  301
+/alpine.html   /all-kindle-linux-chroots  301
+# KPM and the FAQ content moved into the jailbreaking guide
+/kpm        /jailbreaking  301
+/kpm.html   /jailbreaking  301
+/faq        /jailbreaking  301
+/faq.html   /jailbreaking  301
+# Single KOReader plugin pages merged into the plugins list
+/koclock        /plugins  301
+/koclock.html   /plugins  301
+/koweather        /plugins  301
+/koweather.html   /plugins  301
+/screeny        /plugins  301
+/screeny.html   /plugins  301
+/screenlockpin        /plugins  301
+/screenlockpin.html   /plugins  301
+/telegram        /plugins  301
+/telegram.html   /plugins  301
+/tailscale        /plugins  301
+/tailscale.html   /plugins  301
+# Browser patch page merged into the patches list
+/kindlebrowserpatch        /patches  301
+/kindlebrowserpatch.html   /patches  301
+# Pages replaced by homepage cards
+/kcc        /  301
+/kcc.html   /  301
+/kindlekraft        /  301
+/kindlekraft.html   /  301
+/kreate        /  301
+/kreate.html   /  301
+/abiword        /  301
+/abiword.html   /  301
+
+# Mistyped links seen in Search Console
+/plugins,  /plugins  301
+/imagesgefunden  /images  301

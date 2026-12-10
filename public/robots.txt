@@ -1,5 +1,4 @@
 User-agent: *
-Disallow: /downloads/
 Allow: /
 
 Sitemap: https://kindlemodshelf.me/sitemap.xml
