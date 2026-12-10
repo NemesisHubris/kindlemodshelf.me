@@ -261,7 +261,7 @@ These are untested unless noted. Some need a server, an API key or a Home Assist
   - [**Simple UI v1.5 Wallpapers and Icon Packs (Reddit post)**](https://www.reddit.com/r/koreader/comments/1te05y5/update_simple_ui_v15_wallpapers_custom_icon_packs/) \- Wallpapers, icon packs and UI fonts for SimpleUI. Described in the Reddit post; not checked yet
   - [**K-Bridge**](https://github.com/Soshi31/K-Bridge) \- Desktop app: converts PDFs to EPUB and sends screensavers and wallpapers to KOReader over SSH (new project)
   - [**Life Dashboard**](https://github.com/davidhampgonsalves/Life-Dashboard) \- Low-power e-ink dashboard for everyday life, on a hacked Kindle (needs setup on the device)
-  - [**InkDock**](https://github.com/maheshsaiganesh/inkdock) \- Uses a Windows PC or Mac to render an always-on e-ink dashboard for a jailbroken Kindle. New project (days old), needs a computer running Python. Freezes the stock interface while it runs
+  - [**InkDock**](/inkdock) \- Turns a Kindle into an always-on dashboard (weather, calendar, music, stats) drawn by a Windows PC or Mac. Needs a computer running Python and takes over the Kindle screen while it runs ([GitHub](https://github.com/maheshsaiganesh/inkdock))
 
 ## Icon Packs, Fonts and Theme Tools
 
@@ -303,7 +303,7 @@ These run on a server or a computer you control. None of them needs a Kindle jai
   - [**KOSSH**](https://github.com/guo-yong-zhi/KOSSH) \- Kindle SSH server extracted from KOReader, packaged as a KUAL extension
   - [**Kindle SSH Client Guide**](https://github.com/Mounstroya/kindle-ssh-guide) \- Guide to a working outbound SSH client on a jailbroken Kindle over Tailscale
   - [**Kindle Button Handler**](https://github.com/sumdher/kindle_button_handler) \- Physical button remapper for jailbroken Kindles, with app-specific rules (beta, KUAL)
-  - [**Kindle Button Mapper**](https://github.com/zampierilucas/kindle-button-mapper-rs) \- Maps controller and keyboard buttons to keys or scripts. Runs a boot service and swaps in its own keyboard input module, so keep a way back to a normal boot
+  - [**Kindle Button Mapper**](https://github.com/zampierilucas/kindle-button-mapper-rs) \- Maps controller and keyboard buttons to keys or scripts. Adds a boot service, so keep a way back to a normal boot
   - [**kindle-pagefix**](https://github.com/Flyn/kindle-pagefix) \- KUAL extension for left-hand page turns (2014)
   - [**kual-fastfetch**](https://github.com/CivNotSiv/kual-fastfetch) \- KUAL extension with fastfetch and figlet binaries
   - [**pytimelit**](https://github.com/largomst/pytimelit) \- KUAL literary clock. Tested only on a Kindle Touch
@@ -314,7 +314,7 @@ These run on a server or a computer you control. None of them needs a Kindle jai
 
 Page turners and remotes that connect to the Kindle or to KOReader over Bluetooth or Wi-Fi.
 
-  - [**Kindle HID Passthrough**](https://github.com/zampierilucas/kindle-hid-passthrough) \- Bluetooth page turners, keyboards and controllers on a Kindle. Adds a boot service and prebuilt kernel modules, so read the README for your model first. Also installs through KindleForge
+  - [**Kindle HID Passthrough**](https://github.com/zampierilucas/kindle-hid-passthrough) \- Bluetooth page turners, keyboards and controllers on a Kindle. Adds a boot service and kernel modules, so read the README for your model first ([Reddit post](https://www.reddit.com/r/kindlejailbreak/comments/1xc7ned/))
   - [**Android Bluetooth Page-Turner App (Reddit post)**](https://www.reddit.com/r/kindlejailbreak/comments/1v8m0qk/made_a_free_android_bluetooth_pageturner_app/) \- A free Android app for turning pages over Bluetooth. Described in the Reddit post; not checked yet
   - [**Galaxy Watch Bezel Page-Turner (Reddit post)**](https://www.reddit.com/r/koreader/comments/1v52pmv/i_got_my_galaxy_watch_bezel_working_as_a_koreader/) \- Uses the Galaxy Watch bezel to turn pages in KOReader. Described in the Reddit post; not checked yet
   - [**Wear OS Watch Remote (Reddit post)**](https://www.reddit.com/r/kindlejailbreak/comments/1vmc2ta/guide_turn_a_wear_os_watch_into_a_koreader_remote/) \- Turns a Wear OS watch into a KOReader remote. Described in the Reddit post; not checked yet
@@ -323,17 +323,17 @@ Page turners and remotes that connect to the Kindle or to KOReader over Bluetoot
 
 ## Battery and Charging
 
-  - [**Charge Limit**](https://github.com/chengandre/ereader-charge-limit) \- Stops charging at a battery level you choose to slow battery wear. Changes charger settings and adds boot files to the system partition. Tested on Paperwhite 3 and 5; it checks your model first and installs nothing if unsupported
+  - [**Charge Limit**](https://github.com/chengandre/ereader-charge-limit) \- Stops charging at a battery level you choose to slow battery wear. Changes charger settings, tested on Paperwhite 3 and 5 ([Reddit post](https://www.reddit.com/r/kindlejailbreak/comments/1xpibn9/))
 
 ## Package Managers and Interface Mods (Alpha)
 
 :::danger
-**Warning:** These are early alpha projects by one developer each. They change system files or the stock interface. Read each README before installing.
+**Warning:** Early alpha projects that change system files or the stock interface. Read each README before installing.
 :::
 
-  - [**K2**](https://github.com/katadelos/k2) \- App store and device manager. Installs KOReader and other packages
-  - [**kppmods**](https://github.com/katadelos/kppmods) \- Native add-ons for the stock Kindle interface. Replaces a system storage script while running; a reboot turns it off. No license file
-  - [**opkg for Kindle**](https://www.reddit.com/r/kindlejailbreak/comments/1x7di0a/) \- Reddit post. Package manager that installs Linux tools such as Python, tmux and rsync with a one line install script run as root. No README yet
+  - [**K2**](https://github.com/katadelos/k2) \- App store and device manager that installs KOReader and other packages ([Reddit post](https://www.reddit.com/r/kindlejailbreak/comments/1xhnwbh/))
+  - [**kppmods**](https://github.com/katadelos/kppmods) \- Native add-ons for the stock Kindle interface. A reboot turns it off ([Reddit post](https://www.reddit.com/r/kindlejailbreak/comments/1xho325/))
+  - [**opkg for Kindle**](https://www.reddit.com/r/kindlejailbreak/comments/1x7di0a/) \- Package manager that installs Linux tools such as Python, tmux and rsync. Run the install script as root ([GitHub](https://github.com/katadelos/eink-opkg-beta))
 
 ## Developer and Hardware Projects
 
@@ -344,11 +344,11 @@ Page turners and remotes that connect to the Kindle or to KOReader over Bluetoot
 ## Replacement Reader Systems
 
 :::danger
-**Warning:** These replace the whole reading interface. They are the mods most likely to cause trouble. Both are new and by one developer each. Keep a way back to KOReader and the stock interface before trying either one.
+**Warning:** These replace the whole reading interface and are the mods most likely to cause trouble. Keep a way back to KOReader and the stock interface before trying either one.
 :::
 
-  - [**Verso**](https://github.com/ShaderCompilation/Verso) \- Reading app and interface that replaces KOReader. Public beta, signed updates
-  - [**Embrith**](https://github.com/yunshuangxiao/embrith) \- Runs an Android 7.1 system inside the Kindle. Large download of prebuilt system files, and the Kindle interface stops while it runs
+  - [**Verso**](https://github.com/ShaderCompilation/Verso) \- Reading app and interface that replaces KOReader. Public beta ([Reddit post](https://www.reddit.com/r/kindlejailbreak/comments/1ycke4b/))
+  - [**Embrith**](https://github.com/yunshuangxiao/embrith) \- Runs an Android 7.1 system inside the Kindle. Large download, and the Kindle interface stops while it runs ([Reddit post](https://www.reddit.com/r/kindlejailbreak/comments/1y4enrr/))
 
 ## Reader Apps
 
