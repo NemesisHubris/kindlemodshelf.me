@@ -41,6 +41,7 @@
   - [**KOSyncthing+**](https://github.com/d0nizam/kosyncthing_plus.koplugin) \- Managed Syncthing daemon inside KOReader with Wi-Fi handling and conflict resolution
   - [**Backup**](https://github.com/ultimatejimmy/backup.koplugin) \- Device backup and restore
   - [**Syncery**](https://github.com/d0nizam/syncery.koplugin) \- Cross-device sync of reading progress, annotations, metadata and font/style settings
+  - [**Highlight Sync**](https://github.com/gitalexcampos/koreader-Highlight-Sync) \- Merges highlights, notes and bookmarks across devices through WebDAV or Dropbox (beta)
   - [**Deluxe Sync**](https://github.com/jadehawk/deluxe-sync.koplugin) \- Multi-server capable KOReader Sync client
   - [**Library Sync**](https://github.com/komadorirobin/library-sync.koplugin) \- Sync missing books from a Booklore/Grimmory OPDS server
   - [**OPDS Folder Sync**](https://github.com/koesac/OPDSfoldersync.koplugin) \- Per-catalog sync folders and automatic downloads for OPDS
@@ -56,6 +57,8 @@
   - [**Readeck (iceyear)**](https://github.com/iceyear/readeck.koplugin) \- Readeck integration
   - [**Wallabag 2**](https://github.com/clach04/wallabag2.koplugin) \- Wallabag v2 server integration
   - [**Hardcover**](https://github.com/Billiam/hardcoverapp.koplugin) \- Update reading status on Hardcover.app
+  - [**Obsidian KOReader Highlights**](https://github.com/t5k6/obsidian-koreader-highlights) \- Obsidian plugin that imports your KOReader highlights and notes into Obsidian notes
+  - [**KOReader Obsidian Sync**](https://github.com/MySTerY1747/KOReader-Obsidian-Sync) \- Script that copies new KOReader highlights into your Obsidian book notes. Back up your vault first
   - [**Telegram Highlights**](https://github.com/0xmiki/telegramhighlights.koplugin) \- Send highlights to Telegram bot with images
   - [**Zotero**](https://github.com/stelzch/zotero.koplugin) \- Browse and download from Zotero collections
   - [**Audiobookshelf**](https://github.com/naleo/audiobookshelf.koplugin) \- Browse and download from Audiobookshelf server
