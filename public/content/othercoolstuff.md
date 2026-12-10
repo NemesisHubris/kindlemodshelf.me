@@ -208,6 +208,8 @@ Calibre plugins need Calibre installed on your computer. Most of them convert or
   - [**calibre-kindle-asin-fixer**](https://github.com/JediRhymeTrix/calibre-kindle-asin-fixer) \- Sets the correct Kindle ASIN in Calibre metadata so Colorsoft covers display
   - [**calibre-kindle-comics**](https://github.com/pavelzw/calibre-kindle-comics) \- Converts CBZ and CBR comics to MOBI for Kindle (Calibre plugin, 2021)
   - [**Kindle Cover Fixer**](https://github.com/scotjam/calibre_kindle_cover_fixer) \- Embeds covers and ASINs so sideloaded books show covers (unofficial Calibre plugin)
+  - [**KOReader Calibre Plugin**](https://github.com/harmtemolder/koreader-calibre-plugin) \- Calibre plugin that copies KOReader reading progress and annotations into Calibre metadata
+  - [**KindleUnpack**](https://github.com/kevinhendricks/KindleUnpack) \- Unpacks non-DRM Kindle and MobiPocket ebooks into their parts
   - [**Calibre X-Ray Plugin**](https://github.com/stoduk/calibre_plugin_xray) \- Generates Kindle X-Ray and About the Book files in Calibre (2016, older)
   - [**epub-converter**](https://github.com/AlekseyFadeev/epub-converter) \- Single-file FB2 to EPUB converter that runs in the browser
   - [**Fix-Kindle-Ebook-Cover**](https://github.com/bookfere/Fix-Kindle-Ebook-Cover) \- Repairs damaged covers of Kindle ebooks (Python, older)
@@ -229,6 +231,7 @@ Calibre plugins need Calibre installed on your computer. Most of them convert or
   - [**BooksByMail**](https://github.com/mcastillof/BooksByMail) \- KUAL extension that receives books by email on a Kindle PW1 (older, PW1 only)
   - [**kual-wifi-transfer**](https://github.com/mzlogin/kual-wifi-transfer) \- Wi-Fi book transfer over KUAL (Chinese docs)
   - [**push-to-kindle**](https://github.com/Aneureka/push-to-kindle) \- Web tool for pushing documents to your Kindle (Chinese docs)
+  - [**KindleEar**](https://github.com/cdhigh/KindleEar) \- Self-hosted service that collects RSS feeds and web content and sends them to your Kindle
   - [**send-to-kindle-telegram-bot**](https://github.com/michaelfmnk/send-to-kindle-telegram-bot) \- Self-hosted Telegram bot that sends documents to your Kindle (Docker)
   - [**sendKindle**](https://github.com/kparal/sendKindle) \- CLI for emailing files to your Kindle (older)
   - [**webkin**](https://github.com/mr-karan/webkin) \- CLI tool that sends web pages to your Kindle
@@ -281,6 +284,7 @@ Check each font's licence before you use it.
 These run on a server or a computer you control. None of them needs a Kindle jailbreak.
 
   - [**KOReader Sync Server (official)**](https://github.com/koreader/koreader-sync-server) \- The official self-hostable reading-position sync server
+  - [**kosync-dotnet**](https://github.com/jberlyn/kosync-dotnet) \- Self-hosted KOReader sync server built with .NET, usually run in Docker
   - [**KOReader Sync (nperez0111)**](https://github.com/nperez0111/koreader-sync) \- Self-hosted sync server that keeps reading progress in sync
   - [**liseur-sync**](https://github.com/chmouel/liseur-sync) \- Self-hosted reading-position sync and statistics server
   - [**BookLore**](https://github.com/booklore-app/booklore) \- Self-hosted multi-user library with smart shelves and Kobo and KOReader sync (BookOrbit is its successor)
@@ -339,6 +343,7 @@ Page turners and remotes that connect to the Kindle or to KOReader over Bluetoot
 
   - [**qemu-kindle4**](https://github.com/hezi/qemu-kindle4) \- QEMU machine that emulates the Kindle 4, for development
   - [**esp32-s2-eink**](https://github.com/yuiiio/esp32-s2-eink) \- Drives a Paperwhite 7th gen e-ink panel from an ESP32-S2 (hardware)
+  - [**Awesome E Ink**](https://github.com/asapelkin/awesome-eink) \- Curated list of e-ink readers, tablets, monitors, projects and resources
   - [**FBInk**](https://github.com/NiLuJe/FBInk) \- Framebuffer eInker: prints text and images to an e-ink framebuffer (developer library)
 
 ## Replacement Reader Systems
@@ -349,6 +354,7 @@ Page turners and remotes that connect to the Kindle or to KOReader over Bluetoot
 
   - [**Verso**](https://github.com/ShaderCompilation/Verso) \- Reading app and interface that replaces KOReader. Public beta ([Reddit post](https://www.reddit.com/r/kindlejailbreak/comments/1ycke4b/))
   - [**Embrith**](https://github.com/yunshuangxiao/embrith) \- Runs an Android 7.1 system inside the Kindle. Large download, and the Kindle interface stops while it runs ([Reddit post](https://www.reddit.com/r/kindlejailbreak/comments/1y4enrr/))
+  - [**Inkwell**](https://github.com/pragyaangaur/Inkwell) \- Replaces the Kindle software with its own small Linux system for the Paperwhite 3 and 4, with an offline chatbot and games
 
 ## Reader Apps
 
