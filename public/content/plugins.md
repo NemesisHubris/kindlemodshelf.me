@@ -49,6 +49,7 @@
   - [**Kindle MTP**](https://github.com/danihrndzld/kindlemtp.koplugin) \- USB file transfer (MTP) on newer Kindles while KOReader keeps running
   - [**Remote Library**](https://github.com/dani84bs/RemoteLibrary.koplugin) \- Browse your remote cloud libraries inside KOReader's file manager
   - [**USBNet Calibre Connect**](https://github.com/mireq/KOReader-usbnet-connect-to-calibre) \- Connects KOReader to Calibre over USBNet
+  - [**GitHub Sync**](https://github.com/nhoelterhoff/githubsync.koplugin) \- Two-way GitHub sync: pulls EPUBs from a GitHub repo and pushes highlights, notes and reading stats back
 
 ## Reading Services Integration
 
